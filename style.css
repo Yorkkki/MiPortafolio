@@ -1,0 +1,129 @@
+body{
+    margin: 0;
+    background-color: #eee;
+}
+
+header{
+    background-color: #48e;
+    color: white;
+    padding: 20px;
+    padding-top: 1px;
+    margin: 0;
+    text-align: center;
+}
+
+.Header__tittle {
+    font-size: 50px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.Header__subtitle {
+    font-size: 20px;
+    padding-top: 1px;
+}
+
+.nav{
+    background-color: #454343;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.nav__list{
+    background-color: #454343;
+    margin: 0;
+    text-align: center;
+    padding: 8px;
+}
+
+.nav__item{
+    padding: 10px;
+    display: inline-block;
+    background-color: #454343;
+}
+
+.nav__list {
+    margin: 0;
+}
+
+.nav__link {
+    text-decoration: none;
+}
+
+a{
+    color: whitesmoke;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.Aboutme__tittle{
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px;
+}
+
+.aboutme{
+    text-align: center;
+    width: 50%;
+    height: 180px;
+    padding: 20px;
+    margin: 30px auto;
+    background-color: #fff;
+    box-shadow: #0004 1px 1px 20px;
+    border-radius: 12px;
+}
+
+
+.MyProyects__tittle{
+    padding: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.MyProyects__container{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    padding: 1px;
+}
+
+.MyProyectscontainer__tittle{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.MyProyects__project{
+    text-align: center;
+    width: 300px;
+    height: 200px;
+    padding: 15px;
+    margin: 30px auto;
+    background-color: #fff;
+    box-shadow: #0004 1px 1px 20px;
+    border-radius: 12px;
+    margin-top: -15px;
+}
+
+.contact{
+    color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 30px;
+    padding: 5px;
+    background-color: #454343;
+    text-align: center;
+}
+
+footer{
+    background-color: #454343;
+    color: whitesmoke;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
